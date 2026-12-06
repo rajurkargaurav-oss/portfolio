@@ -1,0 +1,1 @@
+export const environment={apiUrl:'https://YOUR-BACKEND-URL.onrender.com/api'};
